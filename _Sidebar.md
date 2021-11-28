@@ -8,3 +8,4 @@
   - [[database|Config file#database]]
   - [[placeholders|Config file#placeholders]]
   - [[store-placeholders-database|Config file#store-placeholders-database]]
+- **[[FAQ]]**
