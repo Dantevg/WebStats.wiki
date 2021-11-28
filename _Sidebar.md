@@ -1,3 +1,4 @@
+![Web Stats banner](https://github.com/Dantevg/WebStats/blob/master/img/banner.png)
 - **[[Home]]**
 - **[[Getting started]]**
 - **[[Config file]]**
