@@ -1,6 +1,6 @@
-- [[Home]]
-- [[Getting started]]
-- [[Config file]]
+- **[[Home]]**
+- **[[Getting started]]**
+- **[[Config file]]**
   - [[port|Config file#port]]
   - [[columns|Config file#columns]]
   - [[objectives|Config file#objectives]]
