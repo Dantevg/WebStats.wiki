@@ -1,3 +1,5 @@
+![](https://github.com/Dantevg/WebStats/blob/master/img/icon.png)
+
 Welcome to the WebStats wiki! Please be aware that this wiki is under construction atm.
 
 ## Features
@@ -13,3 +15,6 @@ Welcome to the WebStats wiki! Please be aware that this wiki is under constructi
 - **Objective filtering:** In the config file, you can filter which scoreboard objectives should be visible on the webpage. By default, the filter only contains '*', which means all objectives.
 - **Custom column order:** By default, columns are displayed in alphabetical order. You can set your own order and select which columns should be shown.
 - **Online player filter:** You can filter to only display online players for if you have many players
+
+## Demo
+I have made a simple demo page with dummy data for you to try out: [demo](https://dantevg.nl/mods-plugins/WebStats/demo/)
