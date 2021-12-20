@@ -8,14 +8,14 @@ default it only enables the scoreboard source, and it will use all objectives.
 - [PlaceholderAPI](#PlaceholderAPI-connectivity)
 
 # General configuration
-### port
+### port <sub><sup>since v1.0</sup></sub>
 The port number to use. Set this to the port you opened in [[getting Started]] step 2.
 > Example:
 > ```yaml
 > port: 8080
 > ```
 
-### columns
+### columns <sub><sup>since v1.5</sup></sub>
 A list of columnn names, to specify a custom column order. Columns not present
 in this list will be hidden (you don't need to specify the 'player' column; it
 is always present, and always as the first column). By default, all columns
@@ -30,7 +30,7 @@ are displayed in alphabetical order.
 > ![The columns "Player", "Mine Diamond", "Biome" and "Deaths"](https://github.com/Dantevg/WebStats/blob/master/img/config-columns.png)
 
 # Scoreboard source
-### objectives
+### objectives <sub><sup>since v1.1</sup></sub>
 The list of scoreboard objectives to collect. `*` means all objectives.
 > Example: this will add the scoreboard objectives called *Deaths* and
 > *Mine Diamond*
@@ -39,7 +39,7 @@ The list of scoreboard objectives to collect. `*` means all objectives.
 > ```
 
 # Database connectivity
-### database
+### database <sub><sup>since v1.4</sup></sub>
 The configuration for the MySQL database connectivity: (TODO)
 - `hostname`: if you use the database on the same server as your Minecraft
   server, this will be `localhost`. Otherwise, this is the IP or URL to the
@@ -54,7 +54,7 @@ The configuration for the MySQL database connectivity: (TODO)
     `config.yml` contains an example usage which may be helpful.
 
 # PlaceholderAPI connectivity
-### placeholders
+### placeholders <sub><sup>since v1.4</sup></sub>
 The configuration for the PlaceholderAPI connectivity. The key of every entry
 here specifies the placeholder to use, the value sets the displayed name.
 > Example: This will add a column called *Biome* from the placeholder
@@ -64,7 +64,7 @@ here specifies the placeholder to use, the value sets the displayed name.
 >   '%player_biome%': Biome
 > ```
 
-### store-placeholders-database
+### store-placeholders-database <sub><sup>since v1.5</sup></sub>
 The name of the database to use for storing offline players' placeholders
 (many placeholderAPI sources don't have data for offline players). When you
 use this, you need to set the `hostname`, `username` and `password` fields
