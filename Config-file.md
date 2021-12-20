@@ -29,6 +29,9 @@ are displayed in alphabetical order.
 > ```yaml
 > columns: [Mine Diamond, Biome, Deaths]
 > ```
+> Player | Mine Diamond | Biome | Deaths
+> -------|--------------|-------|-------
+> 
 > ![The columns "Player", "Mine Diamond", "Biome" and "Deaths"](https://github.com/Dantevg/WebStats/blob/master/img/config-columns.png)
 
 # Scoreboard source
@@ -44,18 +47,57 @@ The list of scoreboard objectives to collect. `*` means all objectives.
 # Database connectivity
 ### database
 <sup>(since v1.4)</sup>  
-The configuration for the MySQL database connectivity: (TODO)
-- `hostname`: if you use the database on the same server as your Minecraft
-  server, this will be `localhost`. Otherwise, this is the IP or URL to the
-  database server.
-- `username` and `password`: you know what to do.
-- `config`: a list of database-table configurations. Each item contains:
-  - `database`: the name of the database to use.
-  - `table`: the name of the table within the database to use.
-  - `convert`: a list of conversion commands. Each item (each command) is
-    in itself also a list of the command followed by its arguments. See the
-    segment on database functionality for command-specific information. The
-    `config.yml` contains an example usage which may be helpful.
+The database credentials, as used by both the MySQL database connectivity
+and the placeholder storer. You can use multiple databases, as long as they
+are located on the same machine. (this was just convenience, open an issue
+if you want multiple databases on multiple machines)
+
+##### database.hostname
+If you use the database(s) on the same server as your Minecraft server, this
+will be `localhost`. Otherwise, this is the IP or URL to the database server.
+
+##### database.username & database.password
+You know what to do.
+
+##### database.config
+A list of database-table configurations. This item is specific to the MySQL
+connectivity, the placeholder storer does not use this. To enable the MySQL
+source, uncomment this. Each item contains:
+- `database`: the name of the database to use.
+- `table`: the name of the table within the database to use.
+- `convert`: a list of conversion commands. See the wiki page on
+  [[MySQL database connectivity]] for command-specific information. The
+  `config.yml` contains an example usage which may be helpful.
+> Example: This will connect to localhost with given username and
+> password. On request, the table 'mytable' in database 'mydatabase'
+> is loaded. First, the JSON in column 'value' is read and the value
+> in each key of the object is stored in the corresponding column.
+> Then, the UUIDs in column 'id' are converted to player names and
+> the column is renamed to 'Player'.
+> ```yaml
+> database:
+>   hostname: localhost
+>   username: mydatabaseuser
+>   password: mypassword123
+>   config:
+>     - database: mydatabase
+>       table: mytable
+>       convert:
+>         - [json, value]
+>         - [uuid, id]
+> ```
+> With this config, the following database table:
+> id                                   | value
+> :------------------------------------|:-------------------------------------------------
+> 8fe4d255-bdb4-48fc-a364-e8c94a22b421 | <pre lang="json">{"exp": 42.0, "offlineExp": 0.0}</pre>
+> 8fe4d255-bdb4-48fc-a364-e8c94a22b421 | <pre lang="json">{"money": 0.0}</pre>
+> 069a79f4-44e9-4726-a5be-fca90e38aaf5 | <pre lang="json">{"exp": 16.0, "offlineExp": 16.0}</pre>
+> 
+> Is converted to this output on the webpage:
+> Player     | exp  | offlineExp | money
+> -----------|------|------------|------
+> RedPolygon | 42.0 | 0.0        | 0.0
+> Notch      | 16.0 | 16.0       |
 
 # PlaceholderAPI connectivity
 ### placeholders
@@ -84,7 +126,7 @@ commented out)
 > ```yaml
 > database:
 >   hostname: localhost
->   username: customer_12345_mydatabase
+>   username: customer_12345_mydatabaseuser
 >   password: 'GYEXMn7dA$11Nvb9pWZt' # not my password, don't worry
 > 
 > store-placeholders-database: customer_12345_mydatabase
