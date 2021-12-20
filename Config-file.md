@@ -1,6 +1,7 @@
-At first startup, the config file is created. Be sure to also look there as it
-contains the default values and the format in which the file is expected. By
-default it only enables the scoreboard source, and it will use all objectives.
+At first startup, the [config file](https://github.com/Dantevg/WebStats/blob/master/src/config.yml)
+is created. Be sure to also look there as it contains the default values and
+the format in which the file is expected. By default it only enables the
+scoreboard source, and it will use all objectives.
 
 - [General](#General-configuration)
 - [Scoreboard](#Scoreboard-source)
