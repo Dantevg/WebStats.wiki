@@ -9,12 +9,12 @@ For this plugin to work, you need to already have a web server yourself! It is m
 3. **Restart your server** to let it generate the config file. **Change the port number** in `plugins/WebStats/config.yml` to the one you opened in the previous step.
 
 ### On Web server
-1. **Download the `web.zip`** file from the [latest release], and upload the `.js` files to a directory on your web server.  
-*(note: if you downloaded from the Spigot resources page, the files you need are in that zip file, along with the `.jar`)*
+1. **Download the `WebStats-dist.js`** file from the [latest release], and upload it to a directory on your web server.  
+*(note: if you downloaded from the Spigot resources page, the file you need is in that zip file, along with the `.jar`)*
 
 2. **Have a look at [`/web/example/index.html`](https://github.com/Dantevg/WebStats/blob/master/web/example/index.html)**. It contains a basic starting point for you to use, along with some nice-to-have features. The most important things are:
-   1. [Include the JavaScript files](https://github.com/Dantevg/WebStats/blob/5701e1368a39c997f9a264be56067a555925764b/web/example/index.html#L8-L11)
-   2. [Initialise WebStats when the page is loaded](https://github.com/Dantevg/WebStats/blob/5701e1368a39c997f9a264be56067a555925764b/web/example/index.html#L36-L43)
+   1. [Include the JavaScript files](https://github.com/Dantevg/WebStats/blob/f5c26cddddab0afbcabed0925ef51a7b2cec5ada/web/example/index.html#L8)
+   2. [Initialise WebStats when the page is loaded](https://github.com/Dantevg/WebStats/blob/f5c26cddddab0afbcabed0925ef51a7b2cec5ada/web/example/index.html#L14-L27)
 
 ### Further steps
 WebStats can gather statistics from multiple sources: the scoreboard, PlaceholderAPI and MySQL databases.
