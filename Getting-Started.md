@@ -1,6 +1,4 @@
-For this plugin to work, you need to already have a web server yourself! It is mainly meant for people that already have a website for their Minecraft server.
-
-### On Minecraft server
+### Set up plugin
 1. **Download the `.jar`** file from the [latest release] and place it in the `plugins/` folder, like you would with any plugin.  
 *(note: if you downloaded from the [Spigot resources page], you will get a `.zip` file with the files needed for both the minecraft server and the web server)*
 
@@ -8,13 +6,18 @@ For this plugin to work, you need to already have a web server yourself! It is m
 
 3. **Restart your server** to let it generate the config file. **Change the port number** in `plugins/WebStats/config.yml` to the one you opened in the previous step.
 
-### On Web server
-1. **Download the `WebStats-dist.js`** file from the [latest release], and upload it to a directory on your web server.  
-*(note: if you downloaded from the Spigot resources page, the file you need is in that zip file, along with the `.jar`)*
+### Set up webpage front-end
+It is possible to host the web files on your own website, but since version 1.7 WebStats can also serve the webpage for you (like Dynmap). Choose one of these two options:
 
-2. **Have a look at [`/web/example/index.html`](https://github.com/Dantevg/WebStats/blob/master/web/example/index.html)**. It contains a basic starting point for you to use, along with some nice-to-have features. The most important things are:
-   1. [Include the JavaScript files](https://github.com/Dantevg/WebStats/blob/f5c26cddddab0afbcabed0925ef51a7b2cec5ada/web/example/index.html#L8)
-   2. [Initialise WebStats when the page is loaded](https://github.com/Dantevg/WebStats/blob/f5c26cddddab0afbcabed0925ef51a7b2cec5ada/web/example/index.html#L14-L27)
+1. **Easy option: webpage served by WebStats**  
+   To enable WebStats' internal web server, set `serve-webpage` to `true` in [`config.yml`](https://github.com/Dantevg/WebStats/blob/2d88a11077a05e8b28c59ce999872c603a1e7c37/src/config.yml#L17-L20)
+
+2. **Advanced option: webpage served by own web server**
+   1. **Download the `WebStats-dist.js`** file from the [latest release], and upload it to a directory on your web server.  
+*(note: if you downloaded from the Spigot resources page, the file you need is in that zip file, along with the `.jar`)*
+   2. **Have a look at [`/web/example/index.html`](https://github.com/Dantevg/WebStats/blob/master/web/example/index.html)**. It contains a basic starting point for you to use, along with some nice-to-have features. The most important things are:
+      1. [Include the JavaScript files](https://github.com/Dantevg/WebStats/blob/f5c26cddddab0afbcabed0925ef51a7b2cec5ada/web/example/index.html#L8)
+      2. [Initialise WebStats when the page is loaded](https://github.com/Dantevg/WebStats/blob/f5c26cddddab0afbcabed0925ef51a7b2cec5ada/web/example/index.html#L14-L27)
 
 ### Further steps
 WebStats can gather statistics from multiple sources: the scoreboard, PlaceholderAPI and MySQL databases.
