@@ -1,4 +1,4 @@
-![](https://github.com/Dantevg/WebStats/blob/master/img/icon.png)
+![](https://github.com/Dantevg/WebStats/blob/master/img/icon-96.png)
 
 Welcome to the WebStats wiki! You can find everything in the sidebar.
 
