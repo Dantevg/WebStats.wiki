@@ -7,6 +7,7 @@ scoreboard source, and it will use all objectives.
 - [Scoreboard](#Scoreboard-source)
 - [Database](#Database-connectivity)
 - [PlaceholderAPI](#PlaceholderAPI-connectivity)
+- [Discord](#Discord-webhook)
 
 # General configuration
 ### port
@@ -35,6 +36,16 @@ are displayed in alphabetical order.
 > 
 > ![The columns "Player", "Mine Diamond", "Biome" and "Deaths"](https://github.com/Dantevg/WebStats/blob/master/img/config-columns.png)
 
+### store-player-ips
+<sup>(since v1.7)</sup>  
+Whether to persistently store the mapping of IPs to player names. This
+mapping is used to highlight you on the webpage, and will otherwise be
+lost every time the server stops.
+
+### serve-webpage
+<sup>(since v1.7)</sup>  
+Whether to use the internal webserver to serve the webpage, instead of only the raw `stats.json`
+
 # Scoreboard source
 ### objectives
 <sup>(since v1.1)</sup>  
@@ -53,14 +64,14 @@ and the placeholder storer. You can use multiple databases, as long as they
 are located on the same machine. (this was just convenience, open an issue
 if you want multiple databases on multiple machines)
 
-##### database.hostname
+#### database.hostname
 If you use the database(s) on the same server as your Minecraft server, this
 will be `localhost`. Otherwise, this is the IP or URL to the database server.
 
-##### database.username & database.password
+#### database.username & database.password
 You know what to do.
 
-##### database.config
+#### database.config
 A list of database-table configurations. This item is specific to the MySQL
 connectivity, the placeholder storer does not use this. To enable the MySQL
 source, uncomment this. Each item contains:
@@ -132,3 +143,49 @@ commented out)
 > 
 > store-placeholders-database: customer_12345_mydatabase
 > ```
+
+# Discord webhook
+### discord-webhook
+<sup>(since v1.7)</sup>  
+The configuration for the Discord webhook.
+
+#### discord-webhook.url
+The URL to send the webhook requests to. More information on how to get this
+in the [[Discord webhook]] page.
+
+#### discord-webhook.update-interval
+The amount of minutes to wait between updating the embed message.
+
+#### discord-webhook.display-count
+The maximum number of players to show in the embed message.
+
+#### discord-webhook.title
+Text to be displayed before the embed, as a title. This is the title of the
+entire message, individual embeds can also have a title.
+> Example:
+> ```yaml
+> title: Here are the stats for my awesome server!
+> ```
+
+#### discord-webhook.embeds
+A list of embed configs. Each element in this list defines one embed that gets
+added to the message:
+- `title`: an optional title that gets displayed op top of the embed.
+- `sort-column`: the name of the column (statistic) by which the players will
+  be sorted.
+- `sort-direction`: this can be either `ascending` or `descending`. Ascending
+  means that the smallest value will come first, descending will put the largest
+  values on top.
+- `columns`: the list of columns (statistics) to display. Note that when you add
+  more than 2 columns, they will not line up anymore.  
+  If you comment this out, all the columns from `columns` at the top of the file
+  will be added, or all columns in general if that is not present.
+
+> Example:
+> ```yaml
+> - title: Location
+>   sort-column: Player
+>   sort-direction: ascending
+>   columns: [biome]
+> ```
+> ![A discord message with embed titled "Location", showing player "RedPolygon" with biome "taiga"](https://github.com/Dantevg/WebStats/blob/master/img/config-discordmessage.png)
