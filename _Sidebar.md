@@ -2,6 +2,7 @@
 - **[[Home]]**
 - **[[Getting started]]**
 - **[[MySQL database connectivity]]**
+- **[[Discord webhook]]**
 - **[[FAQ]]**
 - **[[Config file]]**
   - [[port|Config file#port]]
