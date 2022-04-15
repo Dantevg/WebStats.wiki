@@ -1,4 +1,4 @@
-![Web Stats banner](https://github.com/Dantevg/WebStats/blob/master/img/banner.png)
+![Web Stats banner](https://github.com/Dantevg/WebStats/blob/master/img/banner-1024x256.png)
 - **[[Home]]**
 - **[[Getting started]]**
 - **[[MySQL database connectivity]]**
