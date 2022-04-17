@@ -4,6 +4,7 @@
 - **[[MySQL database connectivity]]**
 - **[[Discord webhook]]**
 - **[[FAQ]]**
+- **[[Commands]]**
 - **[[Config file]]**
   - [[port|Config file#port]]
   - [[columns|Config file#columns]]
