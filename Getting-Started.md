@@ -17,7 +17,7 @@ It is possible to host the web files on your own website, but since version 1.7 
    1. **Download the `WebStats-dist.js`** file from the [latest release], and upload it to a directory on your web server.  
 *(note: if you downloaded from the Spigot resources page, the file you need is in that zip file, along with the `.jar`)*
    2. **Have a look at [`/web/example/index.html`](https://github.com/Dantevg/WebStats/blob/master/web/example/index.html)**. It contains a basic starting point for you to use, along with some nice-to-have features. The most important things are:
-      1. [Include the JavaScript files](https://github.com/Dantevg/WebStats/blob/f5c26cddddab0afbcabed0925ef51a7b2cec5ada/web/example/index.html#L8)
+      1. [Include the JavaScript file](https://github.com/Dantevg/WebStats/blob/f5c26cddddab0afbcabed0925ef51a7b2cec5ada/web/example/index.html#L8)
       2. [Initialise WebStats when the page is loaded](https://github.com/Dantevg/WebStats/blob/f5c26cddddab0afbcabed0925ef51a7b2cec5ada/web/example/index.html#L14-L27)
 
 ### Further steps
