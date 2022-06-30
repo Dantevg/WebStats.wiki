@@ -10,7 +10,7 @@ If you have a webpage served over HTTPS, it cannot read data from HTTP connectio
 - **Without domain**: It is not possible to set up TLS in this situation, simply because the TLS certificate is tied to a hostname / domain.
 - With **own domain**:
   - You **have hosting**: [Reverse proxy](#reverse-proxy).
-  - You have **no hosting**: [Native HTTPS](#native-https).
+  - You have **no hosting** (also services like Wix, Squarespace): [Native HTTPS](#native-https).
 
 If you serve everything with the internal web server, there is nothing that requires HTTPS, so you may as well leave it plain HTTP.
 
