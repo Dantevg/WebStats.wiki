@@ -9,8 +9,8 @@ The default config file will gather all scoreboard objectives, but if you do not
 If you have a webpage served over HTTPS, it cannot read data from HTTP connections. To get around this, it may be possible to set up WebStats to use HTTPS. It is not easy for a plugin to support HTTPS. There are a couple situations we can distinguish:
 - **Without domain**: It is not possible to set up TLS in this situation, simply because the TLS certificate is tied to a hostname / domain.
 - With **own domain**:
-  - You **have hosting**: [Reverse proxy](#reverse-proxy).
-  - You have **no hosting** (also services like Wix, Squarespace): [Native HTTPS](#native-https).
+  - You **have web hosting**: [Reverse proxy](#reverse-proxy).
+  - You have **no web hosting** (also services like Wix, Squarespace): [Native HTTPS](#native-https).
 
 If you serve everything with the internal web server, there is nothing that requires HTTPS, so you may as well leave it plain HTTP.
 
