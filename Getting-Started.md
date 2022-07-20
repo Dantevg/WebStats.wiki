@@ -11,7 +11,7 @@ It is possible to host the web files on your own website, but since version 1.7 
 
 1. **Easy option: webpage served by WebStats**  
    To enable WebStats' internal web server, set `serve-webpage` to `true` in [`config.yml`](https://github.com/Dantevg/WebStats/blob/2d88a11077a05e8b28c59ce999872c603a1e7c37/src/config.yml#L17-L20).  
-   It is still possible to customise the webpage, by manually adding a modified version of [`index.html`](https://github.com/Dantevg/WebStats/blob/master/src/resources/index.html) or [`style.css`](https://github.com/Dantevg/WebStats/blob/master/src/resources/style.css) to `WebStats/resources/`. Note that they will not be updated automatically when you update the plugin.
+   It is still possible to customise the webpage, by manually adding a modified version of [`index.html`](https://github.com/Dantevg/WebStats/blob/master/src/main/resources/web/index.html) or [`style.css`](https://github.com/Dantevg/WebStats/blob/master/src/main/resources/web/style.css) to `WebStats/resources/`. Note that they will not be updated automatically when you update the plugin.
 
 2. **Advanced option: webpage served by own web server**
    1. **Download the `WebStats-dist.js`** file from the [latest release], and upload it to a directory on your web server.  
