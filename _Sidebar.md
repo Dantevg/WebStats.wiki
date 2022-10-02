@@ -6,9 +6,8 @@
 - **[[FAQ]]**
 - **[[Commands]]**
 - **[[Config file]]**
-  - [[port|Config file#port]]
-  - [[columns|Config file#columns]]
-  - [[objectives|Config file#objectives]]
-  - [[database|Config file#database]]
-  - [[placeholders|Config file#placeholders]]
-  - [[store-placeholders-database|Config file#store-placeholders-database]]
+  - [[General|Config file#General-configuration]]
+  - [[Scoreboard|Config file#Scoreboard-source]]
+  - [[Database|Config file#Database-connectivity]]
+  - [[PlaceholderAPI|Config file#PlaceholderAPI-connectivity]]
+  - [[Discord|Config file#Discord-webhook]]
