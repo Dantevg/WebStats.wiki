@@ -9,7 +9,7 @@ These are the basic installation steps: (also see [Discord's own documentation](
 2. Click Webhooks > new webhook
 3. Set the channel you want the stats to appear in. You don't need to give it a
    name or icon — WebStats will set that itself.
-4. Click "Copy Webhook URL" and paste it in `config.yml` at [`discord-webhook.url`](https://github.com/Dantevg/WebStats/blob/5142255445c528366e17708aa2d498218cd87b60/src/config.yml#L53).
+4. Click "Copy Webhook URL" and paste it in `config.yml` at [`discord-webhook.url`](https://github.com/Dantevg/WebStats/blob/3b7d388d4c0b909e2d768789b04b9eaa55c62559/src/main/resources/config.yml#L78).
    Don't forget to un-comment the `discord-webhook` config section to actually
    enable the webhook.
 5. See the [config file](Config-file#Discord-webhook) page to learn more about how to configure the webhook.
