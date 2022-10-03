@@ -1,4 +1,5 @@
-WebStats has two commands that are there mainly for testing and debugging.
+WebStats has two commands that are there mainly for testing and debugging, and two
+others related to the storage of statistics.
 
 - **/webstats reload — reloads the plugin**  
   Mainly useful when changing the config file without having to restart the
