@@ -28,7 +28,7 @@ There are two ways to set up multiple tables in your own index.html.
    
    In the web configuration, instead of specifying `tableParent`, add `tables`. The
    `tables` field is an object where the keys are names of tables as specified in
-   [[Set up table contents|#Set-up-table-contents]]. The values are again objects that
+   [[Set up table contents|Multiple-tables#Set-up-table-contents]]. The values are again objects that
    contain a `table` field (the `<table>` element) and a `pagination` field (the element
    containing WebStats pagination controls as in the [example index.html](https://github.com/Dantevg/WebStats/blob/b6933f81a5d1092881fb56bf8425ee446ee48e54/web/example/index.html#L56-L60)).
    
