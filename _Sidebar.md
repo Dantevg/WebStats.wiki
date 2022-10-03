@@ -3,6 +3,7 @@
 - **[[Getting started]]**
 - **[[MySQL database connectivity]]**
 - **[[Discord webhook]]**
+- **[[Multiple tables]]**
 - **[[FAQ]]**
 - **[[Commands]]**
 - **[[Config file]]**
