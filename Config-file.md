@@ -56,6 +56,38 @@ A list of column names which belong to the server itself instead of to a
 specific player. Instead of being displayed next to a player, they will be shown
 on the server's own row.
 
+### column-units
+<sup>(since v1.9)</sup>  
+A map from column names to the unit in which the values of that column are
+stored. WebStats will use this information to automatically convert the values
+into the best readable form.
+
+These are the available units:
+- **Time:** `ticks`, `milliseconds`/`ms`, `seconds`/`s`, `minutes`/`min`, `hours`/`h`, `days`/`d`  
+  WebStats will format these time durations in the form `0 days 00:00:00` (leaving out days and hours when zero), or `0.000 s`.
+- **Distance:** `millimetres`/`millimeters`/`mm`, `centimetres`/`centimeters`/`cm`, `blocks`/`metres`/`meters`/`m`, `kilometres`/`kilometers`/`km`  
+  WebStats will convert between any of these units, choosing the unit resulting in a value between 1–999.
+- **Date:** `timestamp` (values like 1693672607), `formatted date` (values such as *Sat, 02 Sep 2023 16:38:32 GMT* or similar)  
+  WebStats will format all dates in the user's locale.
+- **Items:** `items`, `items16` (for 16-stackables such as ender pearls)  
+  WebStats will format item counts in the form `0 st 0`.
+
+> Example:
+> ```yaml
+> column-units:
+>   Play Time: ticks
+>   Aviate: cm
+>   Mine Diamond: items
+>   Last Seen: timestamp
+> ```
+
+### https
+<sup>(since v1.9)</sup>  
+The configuration for serving content over HTTPS (as opposed to plain HTTP). To
+use WebStats with HTTPS, you need to supply a valid certificate yourself.
+
+TODO!
+
 ### store-player-ips
 <sup>(since v1.7)</sup>  
 Whether to persistently store the mapping of IPs to player names. This mapping
