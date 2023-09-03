@@ -84,9 +84,15 @@ These are the available units:
 ### https
 <sup>(since v1.9)</sup>  
 The configuration for serving content over HTTPS (as opposed to plain HTTP). To
-use WebStats with HTTPS, you need to supply a valid certificate yourself.
+use WebStats with HTTPS, you need to supply (and renew!) a valid certificate
+yourself and put it in `plugins/WebStats/`. Note that if you enable HTTPS, you
+can no longer access the stats over plain HTTP.
 
-TODO!
+#### https.keystore-file
+The path to the `.p12` keystore file, relative to `plugins/WebStats/`.
+
+#### https.keystore-password
+The password with which the keystore file is locked.
 
 ### store-player-ips
 <sup>(since v1.7)</sup>  
@@ -98,6 +104,16 @@ the server stops.
 <sup>(since v1.7)</sup>  
 Whether to use the internal webserver to serve the webpage, instead of only the
 raw `stats.json`
+
+### additional-resources
+<sup>(since v1.9)</sup>  
+A list of files in the `plugins/WebStats/web/` directory to expose to the public.
+Note that `serve-webpage` needs to be enabled for these files to be served!
+> Example: this will serve the file at `plugins/WebStats/web/logo.png` to
+> `ip:port/logo.png`.
+> ```yaml
+> additional-resources: [logo.png]
+> ```
 
 ### webpage-title
 <sup>(since v1.8)</sup>  
