@@ -20,3 +20,4 @@ I have made a simple demo page with dummy data for you to try out: [demo](https:
 - **Custom column order:** By default, columns are displayed in alphabetical order. You can set your own order and select which columns should be shown.
 - **Online player filter:** You can filter to only display online players for if you have many players
 - **Statistics export:** Save the statistics in a .csv file so you can make nice graphs.
+- **Column units:** Enter the unit in which the values of a column are stored and they will automatically be converted to the most convenient units.
