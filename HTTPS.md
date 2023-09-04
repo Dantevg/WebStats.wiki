@@ -38,5 +38,18 @@ Since version 1.9, it is possible for WebStats to serve its content over HTTPS. 
 1. **Setting up a subdomain**  
    In your domain's DNS settings, add a subdomain with an A record pointing to your Minecraft server's IP.
 2. **Getting a certificate**  
-   You need to get a TLS certificate for the subdomain. One way to get one is from Let's Encrypt via certbot:
-   1. TODO!
+   You need to get a TLS certificate for the subdomain. One way to get one is from Let's Encrypt via certbot using DNS validation:
+   ```
+   sudo certbot certonly --manual --preferred-challenges dns
+   ```
+3. **Combine the keys into a PKCS12 file**  
+   Once you have `fullchain.pem` and `privkey.pem` files, you need to combine them into a PKCS12 file with a command like the following: (make sure to change the paths to the files)
+   ```
+   sudo openssl pkcs12 -export -out webstats.p12 -in /etc/letsencrypt/live/your.sub.domain/fullchain.pem -inkey /etc/letsencrypt/live/your.sub.domain/privkey.pem -name webstats
+   ```
+4. **Upload the p12 file**  
+   Place the p12 file from the previous step in `plugins/WebStats/`.
+5. **Update config file**  
+   In `config.yml`, uncomment the `http` section and enter the name of the p12 file and its password.
+
+You have now set up HTTPS within the plugin. You yourself are responsible for renewing the certificate, WebStats cannot do that for you (at least, not at the moment). For that, you need to re-do steps 2, 3 and 4 each time.
