@@ -33,7 +33,7 @@ const stats = new WebStats({
 If you are using the internal web server of the plugin, you can place this `index.html` at `plugins/WebStats/web/index.html` (create the `web/` folder if it does not already exist). Note that this file now does not get updated when you update the plugin, so you need to take care of that manually (`index.html` does not change every update, don't worry).
 
 ## In-plugin HTTPS
-Since version 1.9, it is possible for WebStats to serve its content over HTTPS. Be warned, though, that this method is still quite a hassle and requires maintenance at least twice a year; you should only use this when you have no other option. Make sure to read all steps before starting!
+Since version 1.9, it is possible for WebStats to serve its content over HTTPS. Be warned, though, that this method is still quite a hassle and requires maintenance multiple times a year; you should only use this when you have no other option. Make sure to read all steps before starting!
 
 1. **Setting up a subdomain**  
    In your domain's DNS settings, add a subdomain with an A record pointing to your Minecraft server's IP.
@@ -52,4 +52,4 @@ Since version 1.9, it is possible for WebStats to serve its content over HTTPS. 
 5. **Update config file**  
    In `config.yml`, uncomment the `http` section and enter the name of the p12 file and its password.
 
-You have now set up HTTPS within the plugin. You yourself are responsible for renewing the certificate, WebStats cannot do that for you (at least, not at the moment). For that, you need to re-do steps 2, 3 and 4 each time.
+You have now set up HTTPS within the plugin. You yourself are responsible for renewing the certificate! WebStats cannot do that for you. When renewing the certificate, you need to re-do steps 2, 3 and 4 each time and reload WebStats afterwards using `/webstats reload`.
