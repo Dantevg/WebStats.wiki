@@ -4,6 +4,7 @@
 - **[[MySQL database connectivity]]**
 - **[[Discord webhook]]**
 - **[[Multiple tables]]**
+- **[[HTTPS]]**
 - **[[FAQ]]**
 - **[[Commands]]**
 - **[[Config file]]**
