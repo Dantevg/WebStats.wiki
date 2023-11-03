@@ -12,6 +12,7 @@ I have made a simple demo page with dummy data for you to try out: [demo](https:
   - **Placeholders** (requires PlaceholderAPI)
   - **MySQL database:** with a customisable configuration, you can gather statistics from any plugin
 - **Discord integration:** You can add WebStats as a webhook to your Discord server
+- **SkinsRestorer integration:** When present, WebStats will display player heads from SkinsRestorer (also for offline-mode and bedrock players)
 - **Player head display:** The plugin uses the service provided by mc-heads.net to automatically display player heads next to the names.
 - **Objective sorting:** Click on the column headers to sort on that objective. Clicking again reverses the sort.
 - **Automatic data updates:** By default, WebStats refreshes the data every 10 seconds, though this is configurable and can also be disabled.
