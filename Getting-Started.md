@@ -21,7 +21,7 @@ It is possible to host the web files on your own website, but since version 1.7 
       2. [Initialise WebStats when the page is loaded](https://github.com/Dantevg/WebStats/blob/3b7d388d4c0b909e2d768789b04b9eaa55c62559/web/example/index.html#L14-L34)
 
 ### Further steps
-WebStats can gather statistics from multiple sources: the scoreboard, PlaceholderAPI and MySQL databases.
+WebStats can gather statistics from multiple sources: the scoreboard, PlaceholderAPI and MySQL databases. Make sure you have at least one of these set up, otherwise your statistics webpage will stay empty!
 
 #### Scoreboard
 By default only the scoreboard source is enabled. In order to populate the scoreboard, you will need other plugins or datapacks, like [VanillaTweaks](https://vanillatweaks.net/picker/datapacks/) track (raw) statistics.  
