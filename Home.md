@@ -2,6 +2,8 @@
 
 Welcome to the WebStats wiki! You can find everything in the sidebar.
 
+Note: WebStats does not gather any stats by itself, you need to install some datapack that adds scoreboard objectives or a plugin that adds PlaceholderAPI placeholders. Without any of these statistic sources set up, the webpage will be empty.
+
 ## Demo
 I have made a simple demo page with dummy data for you to try out: [demo](https://dantevg.nl/mods-plugins/WebStats/demo/)
 
