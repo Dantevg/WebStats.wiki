@@ -17,15 +17,12 @@ location /online.json {
 }
 ```
 
-You need to configure the [`index.html`](https://github.com/Dantevg/WebStats/blob/master/src/main/resources/web/index.html) so that it reads from this proxy, replace the `host` field with something like this:
+You need to configure the [`index.html`](https://github.com/Dantevg/WebStats/blob/master/src/main/resources/web/index.html) so that it reads from this proxy. Also explicitly specify to use HTTPS in the host field:
 ```javascript
 const stats = new WebStats({
     // required:
     ...
-    connection: new Connection({
-        all: "yourdomain.com/path/to/reverseproxied/stats.json",
-        online: "yourdomain.com/path/to/reverseproxied/online.json",
-    }),
+    host: "https://yourdomain.com/path/to/reverseproxy",
     // optional:
     ...
 })
@@ -34,6 +31,8 @@ If you are using the internal web server of the plugin, you can place this `inde
 
 ## In-plugin HTTPS
 Since version 1.9, it is possible for WebStats to serve its content over HTTPS. Be warned, though, that this method is still quite a hassle and requires maintenance multiple times a year; you should only use this when you have no other option. Make sure to read all steps before starting!
+
+Upcoming version 1.11 will likely contain a more automated way of achieving this.
 
 1. **Setting up a subdomain**  
    In your domain's DNS settings, add a subdomain with an A record pointing to your Minecraft server's IP.
