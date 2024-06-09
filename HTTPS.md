@@ -15,6 +15,10 @@ location /stats.json {
 location /online.json {
     proxy_pass http://ip:port/online.json;
 }
+
+location /tables.json {
+    proxy_pass http://ip:port/tables.json;
+}
 ```
 
 You need to configure the [`index.html`](https://github.com/Dantevg/WebStats/blob/master/src/main/resources/web/index.html) so that it reads from this proxy. Also explicitly specify to use HTTPS in the host field:
