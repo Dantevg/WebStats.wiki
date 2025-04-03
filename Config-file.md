@@ -123,10 +123,18 @@ When using [serve-webpage](#serve-webpage), this is the title of the webpage.
 ### objectives
 <sup>(since v1.1)</sup>  
 The list of scoreboard objectives to collect. `*` means all objectives.
+Since v1.11, you can customise the display name of scoreboard objectives.
 > Example: this will add the scoreboard objectives called *Deaths* and
-> *Mine Diamond*
+> *Mine Diamond*, and display the latter one as *Mine Shiny Rocks*
 > ```yaml
-> objectives: [Deaths, Mine Diamond]
+> objectives:
+> - Deaths
+> - Mine Diamond: Mine Shiny Rocks
+> ```
+
+> Example: this will list all scoreboard objectives
+> ```yaml
+> objectives: ['*']
 > ```
 
 # Database connectivity
@@ -222,6 +230,18 @@ commented out)
 >   password: 'GYEXMn7dA$11Nvb9pWZt' # not my password, don't worry
 > 
 > store-placeholders-database: customer_12345_mydatabase
+> ```
+
+### placeholder-empty-values
+<sup>(since v1.11)</sup>  
+These are the values that placeholders return when there is no data. WebStats
+automatically detects an empty response and the name of the placeholder as
+empty, but some placeholders have some default content.
+> Example: this sets the "empty" value for the placeholder '%player_biome%' to
+> '"0"' (nonsensical example but you get the point)
+> ```yaml
+> placeholder-empty-values:
+>   '%player_biome%': 0
 > ```
 
 # Discord webhook
