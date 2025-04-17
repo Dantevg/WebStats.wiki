@@ -71,6 +71,8 @@ These are the available units:
   WebStats will format all dates in the user's locale.
 - **Items:** `items`, `items16` (for 16-stackables such as ender pearls)  
   WebStats will format item counts in the form `0 st 0`.
+- **Percentage:** `percent`  
+  WebStats will format these values with a `%` appended, values are assumed to be between 0 and 100.
 
 > Example:
 > ```yaml
