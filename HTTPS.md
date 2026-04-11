@@ -1,9 +1,7 @@
-If you have a webpage served over HTTPS (i.e. using TLS), all resources it uses must be served over HTTPS as well. It is not easy for a plugin to support HTTPS and the data that gets sent is not sensitive, so you should use plain HTTP if you do not *need* TLS. There are a couple situations we can distinguish:
+It is possible to use HTTPS for WebStats, although it can be hard to set up and it is not always necessary (the data from WebStats is not sensitive). If you serve everything with the internal web server (using the `serve-webpage` config option), you do not need HTTPS. In this situation, it is easier to not bother setting up HTTPS. But if you use WebStats on an external webpage served over HTTPS, the WebStats data must be served over HTTPS as well. There are a couple situations we can distinguish:
 - **Without domain name**: It is not possible to set up TLS in this situation, simply because the TLS certificate is tied to a hostname / domain.
-- With **your own domain**, **with web hosting** and access to the server configuration: [Reverse proxy](#reverse-proxy).
+- With **your own domain**, **with web hosting** and access to the server configuration: [Reverse proxy](#reverse-proxy). This is the recommended solution, if possible.
 - With **your own domain** and **access to its DNS settings** (also services like Wix, Squarespace): [In-plugin HTTPS](#in-plugin-https).
-
-If you serve everything with the internal web server, there is nothing that requires HTTPS, so you may as well leave it plain HTTP.
 
 ## Reverse proxy
 If you have your own hosting (regardless of if you use it for WebStats), you can set up a reverse proxy. The following is an example Nginx configuration (thanks to [@coco0305](https://github.com/coco0325) for the example in [this issue](https://github.com/Dantevg/WebStats/issues/12#issuecomment-976046513)):
